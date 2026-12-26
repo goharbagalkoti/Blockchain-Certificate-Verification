@@ -1,0 +1,32 @@
+build/
+node_modules/
+.env
+.env.*
+!.env.example
+
+student_db.json
+
+public/certificates/
+public/imgs/qrcodes/
+
+*.log
+
+server copy*.js
+server-copy*.js
+Samples/
+Samples - Copy/
+
+public/certificates/
+public/imgs/qrcodes/
+
+public/imgs/*-student*
+public/imgs/*-admin*
+public/imgs/*-verifier*
+public/imgs/*team*
+public/imgs/1758908100756-team.png
+public/imgs/1758915239430-admin.png
+public/imgs/1758915276333-student.png
+public/imgs/1758915456842-verifier.png
+public/imgs/1761207242946-student_photo.jpg
+public/imgs/1761207489785-student_photo2.jpg
+Thumbs.db
